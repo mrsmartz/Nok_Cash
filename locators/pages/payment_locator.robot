@@ -1,0 +1,11 @@
+*** Variables ***
+${btn_detail_locator}                           ///button[@data-testid="payment-summary-info-view-more"]
+${btn_detail_order_cash_locator}                //span[@data-testid="nokcash-amount"]
+${btn_detail_order_sub_price_locator}           //span[@data-testid="sub-total"]
+${btn_detail_order_total_price_locator}         //span[@data-testid="total-price"]
+${btn_detail_order_payment_amount_locator}      //span[@class="text-title-l font-semibold payment-summary_discount_text_primary__Ndilo"]
+${btn_copy_bank_account_no_locator}             (//span[@class="text-label-l font-medium"])[1]
+${btn_choose_file_locator}                      //span[@data-testid="dialog-modal-header-text"]
+${btn_slip_preview_locator}                     //img[@data-testid="slip-attachment-slip-preview"]
+${btn_cancel_order_locator}                     //span[@class="text-label-l font-medium text-tertiary"]
+${lbl_session_timeout_locator}                  //p[@data-testid="dialog-modal-header-text"]
